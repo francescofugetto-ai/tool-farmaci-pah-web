@@ -416,7 +416,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card"><h3>Limiti per questo paziente</h3><ul class="lista" id="limiti"></ul></div>
 
 <div class="foot">
-  <strong>Fonte.</strong> 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. <em>Eur Heart J</em> 2022;43:3618–3731, con il supplementare — dosi dell'adulto (Tab. 19, p. 3664), farmaci del test (Tab. 12, p. 3647), Rec. Table 1 (p. 3648), Rec. Table 6 (p. 3663), Rec. Table 7 (p. 3664), Rec. Table 10 (p. 3670), bambino (Tab. 22, p. 3684); classi in monoterapia (supplementare, Tab. S3, p. 10), interazioni (supplementare, Tab. S4, pp. 10–11). <strong>Rene, fegato, interazioni, bambino</strong> dalle schede tecniche lette il 27/10/2026, citate per principio attivo: ambrisentan, bosentan, macitentan, sildenafil, tadalafil per l'IAP, riociguat, macitentan/tadalafil, selexipag, iloprost inalatorio, treprostinil per la CTEPH, ossido nitrico (EMA); iloprost e.v., epoprostenolo, treprostinil per l'IAP, amlodipina, nifedipina, diltiazem, felodipina (AIFA); per ciò che in Europa non c'è, le etichette FDA di selexipag, treprostinil inalatorio e treprostinil orale. Disponibilità: Banca dati farmaci AIFA, 27/10/2026. Ogni numero mostrato porta la sua fonte.<br><br>
+  <strong>Fonte.</strong> 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. <em>Eur Heart J</em> 2022;43:3618–3731, con il supplementare — dosi dell'adulto (Tab. 19, p. 3664), farmaci del test (Tab. 12, p. 3647), Rec. Table 1 (p. 3648), Rec. Table 6 (p. 3663), Rec. Table 7 (p. 3664), Rec. Table 10 (p. 3670), bambino (Tab. 22, p. 3684); classi in monoterapia (supplementare, Tab. S3, p. 10), interazioni (supplementare, Tab. S4, pp. 10–11). <strong>Rene, fegato, interazioni, bambino</strong> dalle schede tecniche lette il 27/10/2026, citate per principio attivo: ambrisentan, bosentan, macitentan, sildenafil, tadalafil per l'IAP, riociguat, macitentan/tadalafil, selexipag, iloprost inalatorio, treprostinil per la CTEPH, ossido nitrico (EMA); iloprost e.v., epoprostenolo, treprostinil per l'IAP, amlodipina, nifedipina, diltiazem, felodipina (AIFA); per le statine con il diltiazem, lette il 04/12/2026, simvastatina, atorvastatina e lovastatina (AIFA); per ciò che in Europa non c'è, le etichette FDA di selexipag, treprostinil inalatorio e treprostinil orale. Disponibilità: Banca dati farmaci AIFA, 27/10/2026. Ogni numero mostrato porta la sua fonte.<br><br>
   Strumento personale di studio e consultazione: <strong>non sostituisce il centro per l'ipertensione polmonare né la scheda tecnica</strong>. Calcola la clearance di Cockcroft-Gault nell'adulto e legge le dosi per età e peso. Non salva i dati e non li invia in rete.
 </div>
 </div>
@@ -449,7 +449,9 @@ html.js.motore-ko #nomotore{display:block}
     epo:"scheda tecnica di epoprostenolo, AIFA, reso disponibile il 17/03/2026", tre:"scheda tecnica di treprostinil per l'IAP, AIFA, revisione del 13/02/2026",
     trec:"scheda tecnica di treprostinil per la CTEPH, EMA, testo del 31/07/2025", aml:"scheda tecnica di amlodipina, AIFA, reso disponibile il 22/02/2023",
     nif:"scheda tecnica di nifedipina, AIFA, rilascio prolungato e gocce", dil:"scheda tecnica di diltiazem, AIFA, reso disponibile il 17/01/2025",
-    fel:"scheda tecnica di felodipina, AIFA, reso disponibile il 13/10/2023", no:"scheda tecnica di ossido nitrico, EMA, testo del 15/05/2025"
+    fel:"scheda tecnica di felodipina, AIFA, reso disponibile il 13/10/2023", no:"scheda tecnica di ossido nitrico, EMA, testo del 15/05/2025",
+    sim:"scheda tecnica di simvastatina, AIFA, reso disponibile il 02/07/2026", atv:"scheda tecnica di atorvastatina, AIFA, reso disponibile il 23/02/2023",
+    lov:"scheda tecnica di lovastatina, AIFA, reso disponibile il 19/12/2025"
   };
   function st(k, par) { return ' <span class="pg">' + SC[k] + ", § " + par + "</span>"; }
   function pg(x) { return ' <span class="pg">' + x + "</span>"; }
@@ -469,7 +471,7 @@ html.js.motore-ko #nomotore{display:block}
     eritromicina:"Eritromicina", claritromicina:"Claritromicina, telitromicina o nefazodone", cimetidina:"Cimetidina",
     rifampicina:"Rifampicina", fenitoina:"Fenitoina", carbamazepina:"Carbamazepina o fenobarbital", iperico:"Iperico",
     gemfibrozil:"Gemfibrozil", clopidogrel:"Clopidogrel", deferasirox:"Deferasirox", teriflunomide:"Teriflunomide", trimetoprim:"Trimetoprim", valproato:"Acido valproico o probenecid",
-    warfarin:"Warfarin o altro antagonista della vitamina K", statine:"Simvastatina o atorvastatina", contraccettivi:"Contraccettivi ormonali",
+    warfarin:"Warfarin o altro antagonista della vitamina K", statine:"Simvastatina, atorvastatina o lovastatina", contraccettivi:"Contraccettivi ormonali",
     alfabloccanti:"Doxazosina o altri alfa-bloccanti", sacval:"Sacubitril/valsartan", antitrombotici:"Anticoagulanti o antiaggreganti", vasodilatatori:"Altri vasodilatatori o antipertensivi",
     diltiazem:"Diltiazem", betabloccanti:"Beta-bloccanti o antiaritmici", digossina:"Digossina", ivabradina:"Ivabradina", lomitapide:"Lomitapide", dantrolene:"Dantrolene e.v.",
     erlotinib:"Erlotinib o gefitinib", antiacidi:"Antiacidi con idrossido di alluminio o di magnesio", fumo:"Fuma"
@@ -489,7 +491,7 @@ html.js.motore-ko #nomotore{display:block}
     diltiazem:[
       I(["amiodarone","ivabradina","lomitapide","dantrolene"], "stop", "<b>Amiodarone, ivabradina, lomitapide, dantrolene e.v.:</b> associazione controindicata" + st("dil","4.3, 4.5") + "."),
       I(["betabloccanti","digossina"], "warn", "<b>Beta-bloccanti, digossina, antiaritmici:</b> bradicardia e blocchi: sorveglianza con l'ECG" + st("dil","4.5") + "."),
-      I(["statine"], "warn", "<b>Statine:</b> ne aumenta i livelli: meglio una non metabolizzata dal CYP3A4" + st("dil","4.5") + "."),
+      I(["statine"], "warn", "<b>Statine:</b> ne aumenta i livelli: meglio una non metabolizzata dal CYP3A4" + st("dil","4.5") + ". Dalle schede delle statine: simvastatina al massimo 20 mg/die" + st("sim","4.2, 4.4") + "; atorvastatina: la dose massima più bassa va considerata, senza un numero, con il monitoraggio clinico anche dopo l'inizio o un cambio di dose del diltiazem" + st("atv","4.5, Tab. 1") + "; lovastatina: la scheda mette il diltiazem fra i potenti inibitori del CYP3A4, con cui l'uso «dovrebbe essere evitato» salvo che i benefici prevalgano sul rischio: nessuna dose, decide lo specialista" + st("lov","4.4") + "."),
       I(["ciclosporina"], "warn", "<b>Ciclosporina:</b> si riduce la dose, e si guardano i livelli" + st("dil","4.5") + "."),
       I(["antitrombotici"], "warn", "<b>DOAC:</b> cautela, sanguinamento" + st("dil","4.5") + "."),
       I(["nitrati"], "warn", "<b>Nitrati:</b> titolare gradualmente" + st("dil","4.5") + "."),
